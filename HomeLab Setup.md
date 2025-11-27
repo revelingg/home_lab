@@ -27,3 +27,14 @@
 
 
 ## Network Diagram attached 
+
+<img width="1186" height="718" alt="image" src="https://github.com/user-attachments/assets/0e2b3240-be81-4778-839a-2b7dbb16536a" />
+
+<img width="703" height="382" alt="image" src="https://github.com/user-attachments/assets/c1a275ae-78ec-4659-ac92-4e4ac6b0dbba" />
+
+<img width="420" height="260" alt="image" src="https://github.com/user-attachments/assets/5a378902-1e92-4836-8913-8239a372b69e" />
+
+<img width="1003" height="629" alt="image" src="https://github.com/user-attachments/assets/a5120aa6-c08b-4e25-a74d-288553f4d22b" />
+
+
+

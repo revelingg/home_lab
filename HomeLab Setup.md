@@ -21,9 +21,9 @@
 
 ## DHCP Scope
 	The Scope for this project is as follows
-		- Network: 172.16.0.0/24
-		- Range: 172.16.0.100-200
-		- DNS: 172.16.0.1 (Also serves as the IP address for the domain controller & default gateway being 127.0.0.1 for the DC)
+		- Network: 172.16.x/24
+		- Range: 172.16.x
+		- DNS: 172.16.x.x (Also serves as the IP address for the domain controller & default gateway being 127.0.0.1 for the DC)
 
 
 ## Network Diagram attached 
